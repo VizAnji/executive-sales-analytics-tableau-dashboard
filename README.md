@@ -86,7 +86,7 @@ On the category side, Services ($413K) and Software ($363K) together account for
 
 ---
 
-### 4. 🌍 Geographic Performance — The Nordics Outpace the UK When Counted Together
+### 4. Geographic Performance — The Nordics Outpace the UK When Counted Together
 
 <img width="470" height="350" alt="Screenshot 2026-05-21 at 12 58 41 AM" src="https://github.com/user-attachments/assets/32e692c3-34c5-4e5d-9f34-cd84abff43e2" />
 
